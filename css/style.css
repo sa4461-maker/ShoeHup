@@ -1,0 +1,705 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.header{
+    width: 100%;
+    height: 55px;
+    background-color: rgba(236, 144, 25, 0.9);
+    position: fixed;
+    z-index: 1000;
+}
+
+.i1{
+    color: aliceblue;
+   font-size: 30px;
+   padding:10px 20px;
+}
+
+.search{
+    width: 250px;
+    position: relative;
+    display: inline-block;
+}
+
+.search input{
+    width: 100%;
+    padding: 8px 8px 2px 30px;
+    border-radius: 20px;
+    border: 2px solid #fff;
+}
+
+.icon{
+position: absolute;
+left: 8px;
+top: 50%;
+transform: translateY(-50%);
+}
+
+.list{
+    float: right;
+    list-style-type: none;
+}
+
+.list li{
+    display: inline-block;
+    margin: 15px 20px 0 0;
+}
+
+.list li a{
+    text-decoration: none;
+    font-size: 17px;
+    position: relative;
+}
+
+.list li a::after, .list .blog .dropdown li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+}
+
+.list li a:hover::after, .list .blog .dropdown li a:hover::after{
+    width: 100%;
+    transition: 0.5s;
+}
+
+.list .blog .dropdown{
+    visibility: hidden;
+    width: 140px;
+    height: 150px;
+    line-height: 30px;
+    position: absolute;
+}
+
+.list .blog:hover .dropdown{
+    visibility: visible;
+}
+
+/*Grouping Properities///////////////////////////////////////////////////////////////////////////////////////*/
+
+.list .blog .dropdown li a::after, .home-content button, .welcome-line, .featured-line, .offer-line, .pricing-line, .team-line, .team-icon, .recent-line{
+    background-color: orange;
+}
+
+.list .blog .dropdown li a, .icon, .welcome-title h2, .welcome-content .i, .welcome-content h2, .welcome-content p a, .featured-title h2, .featured-icon a, .offer-title h2, .offer-icon, .offer-content:hover .text h2, .award-icon .i-award, .pricing-title h2, .pricing-content:hover .p, .person-container h3, .team-title h2, .team-content:hover .team-p, .recent-title h2{
+    color: orange;
+}
+
+.list .blog .dropdown li a, .list li a,  #home-p,  #home-h2, .home-content button, .welcome-title h2, .welcome-content h2, .welcome-content p a, .featured-title h2, .offer-title h2, .text h2, .us-text h2, .award-icon, .pricing-title h2, .pricing-paragraph, .pricing-p, button, .person, .team-content h2, .team-title h2, .recent-title h2, .r-content a{
+     text-transform: capitalize;
+}
+
+.list .blog .dropdown, .home-content, .welcome-title, .welcome-content div, .featured-title, .featured-container .img, .featured-content, .featured-icon, .offer-title, .us-img, .award-icon, .pricing-title, .p-content, .team-title, .team-content, .recent-title, .r-content, .last{
+    text-align: center;
+}
+
+.home, .featured-container .img, .award, .person{
+     background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.home-overlay, .featured-overlay, .award-overlay, .person-overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+}
+
+.welcome-line, .featured-line, .offer-line, .pricing-line, .team-line, .recent-line{
+    width: 70px;
+    height: 2px;
+    margin: 10px auto;
+}
+
+.welcome-content div::after, .offer-content::after, .pricing-content::after, .team-content::after, .recent-content::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0px;
+}
+
+.welcome-content div:hover::after, .offer-content:hover::after, .pricing-content:hover::after, .team-content:hover::after, .recent-content:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+}
+
+.welcome-title, .featured-title, .offer-title, .pricing-title, .team-title, .recent-title {
+   width: 300px;
+   height: 50px;
+   margin:70px auto;
+}
+
+.welcome-title h2, .featured-title h2, .offer-title h2, .award-icon .i-award, .pricing-title h2, .team-title h2, .recent-title h2{
+    font-size: 30px;
+}
+.featured-container, .offer-container{
+    width: 1080;
+    height: 500px;
+    margin: auto;
+    margin-top: -40px;
+}
+
+.award, .person{
+    height: 300px;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.person-content img, .team-img img, .featured-content{
+    width: 100%;
+    height: 100%;
+}
+
+.featured-content h2, .p, .team-content p, .last p{
+    text-transform: uppercase;
+}
+
+.list li a, .home-content button, .featured-content p, .award-icon p, .person-container h2, .team-content:hover h2, .team-icon, .recent-content:hover h3, .last-icon i{
+    color: #fff;
+}
+
+.list li a::after, .list .blog .dropdown, .featured-icon{
+background-color: #fff;
+}
+
+.pricing-content button, .person-container h3, .team-content p, .r-content img, .last-icon i{
+    margin-top: 10px;
+}
+
+.home-content span, .welcome-content .i,.pricing-p, .circle, .last img{
+    margin-top: 20px;
+}
+
+.featured-title, .offer-title, .us-text h2, .pricing-title, .recent-title{
+padding-top: 20px;
+}
+
+.list .blog .dropdown, .welcome-content div, .offer-content, .pricing-content, .pricing-content button, .team-content, .recent-content, .r-content img, .last img{
+    border-radius: 10px;
+}
+
+.welcome-content div, .offer-content, .pricing-content, .circle, button, .team-content, .recent-content{
+    border: 2px solid orange;
+}
+
+.pricing-content::after, .team-content, .recent-content, .last{
+    background-color: bisque;
+}
+
+.featured-container .img, .offer-content{
+    width: 300px;
+    height: 200px;
+    float: left;
+    margin:20px 30px;
+    position: relative;
+}
+/*/////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+/* first section ///////////////////////////////////////////*/
+.home{
+    height: 100vh;
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-16\ at\ 8.03.23\ PM.jpeg);
+    position: relative;
+}
+
+.home-content{
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+   transform: translate(-50%, -50%);
+}
+
+ #home-p{
+font-size: 35px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ #home-h2{
+  font-size: 80px;
+  font-family: "Dancing Script", cursive;
+}
+
+.home-content span{
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    display: inline-block;
+}
+ .home-content button{
+    width: 100px;
+    height: 40px;
+    margin: 30px 10px 0 0;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+.home-content button:hover{
+    width: 90px;
+    height: 35px;
+    border: 2px solid #fff;
+    opacity: 0.7;
+}
+
+/* second section//////////////////////////////////////////////// */
+.welcome-content{
+    width: 1080;
+    height: 300px;
+    margin: auto;
+}
+
+.welcome-content div{
+    width: 300px;
+    height: 250px;
+    float: left;
+    margin:0 30px;
+    position: relative;
+}
+
+.welcome-content div::after{
+    z-index: 2;
+    background-color: rgba(215, 187, 153, 0.3);
+}
+
+.welcome-content .i{
+    font-size: 25px;
+}
+
+.welcome-content h2{
+    margin: 20px;
+}
+
+.welcome-content .paragraph{
+    letter-spacing: 1px;
+    line-height: 20px;
+}
+.welcome-content p a{
+    position: absolute;
+    z-index: 3;
+    line-height: 70px;
+    text-decoration: none;
+    margin-left: -40px;
+}
+
+.welcome-content div:hover h2{
+    color: rgb(186, 135, 40);
+}
+
+/*third section//////////////////////////////////////////////////*/
+.featured{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.featured-img1{
+background-image: url(../images/WhatsApp\ Image\ 2026-03-16\ at\ 8.03.23\ PM.jpeg);
+}
+
+.featured-img2{
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-22\ at\ 5.02.25\ AM.jpeg);
+}
+
+.featured-img3{
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-22\ at\ 5.02.27\ AM.jpeg);
+}
+
+.featured-img4{
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-22\ at\ 5.02.29\ AM\ \(1\).jpeg);
+}
+
+.featured-img5{
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-22\ at\ 5.02.29\ AM\ \(2\).jpeg);
+}
+
+.featured-img6{
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-22\ at\ 5.02.30\ AM.jpeg);
+}
+
+.featured-content{
+    position: absolute;
+}
+
+.featured-content h2{
+    line-height: 70px;
+}
+
+.featured-icon{
+    width: 40px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 20px;
+    float: left;
+    margin: 40px 0 0 5px;
+    padding-top: 5px;
+}
+
+.heart{
+ margin-left: 110px;
+}
+
+.featured-overlay, .featured-content{
+    visibility: hidden;
+}
+
+.featured-container .img:hover .featured-content, .featured-container .img:hover .featured-overlay{
+    visibility: visible;
+}
+
+/*fourth section/////////////////////////////////////////////////////////*/
+.offer{
+    background-color: antiquewhite;
+}
+
+.offer-icon{
+    width: 30px;
+    height: 100%;
+    font-size: 20px;
+    float: left;
+    margin: 30px 0 0 10px;
+}
+
+.text{
+    width: 270px;
+    height: 150px;
+    letter-spacing: 1px;
+    padding-top: 30px;
+}
+
+.text h2{
+     line-height: 25px;
+}
+
+.text p{
+    padding-top: 10px;
+    color: grey;
+}
+
+.offer-content:hover .text p{
+    color: black;
+}
+
+.offer-content::after{
+    background-color: rgba(74, 47, 7, 0.1);
+}
+
+/*fifth section//////////////////////////////////////////////////////*/
+.us{
+    height: 100vh;
+}
+
+.us-text{
+    width: 600px;
+    height: 500px;
+    margin: 100px 0 0 50px;
+    padding-left: 10px;
+    float: left;
+}
+
+.us-text h2{
+    font-size: 40px;
+}
+
+.us-line{
+    width: 70px;
+    height: 2px;
+    margin: 10px 0 50px 0;
+}
+
+.us-text ul{
+    list-style-type: none;
+}
+
+.us-text li{
+    margin-top: 30px;
+}
+ 
+.us-text p, .us-text li span{
+    color: rgb(172, 91, 248);
+}
+
+.us-img{
+    width: 300px;
+    height: 400px;
+    float: left;
+    margin: 150px 0 0 150px;
+}
+.us-img img{
+    width: 100%;
+    height: 90%;
+}
+
+.dot, .dot1{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.dot{
+    background-color: rgb(171, 170, 170);
+}
+.dot1, .dot:hover, .us-line{
+    background-color: rgb(172, 91, 248);
+}
+
+/*sixth section////////////////////////////////////////////////*/
+.award{
+   background-image: url(../images/WhatsApp\ Image\ 2026-03-22\ at\ 5.02.27\ AM.jpeg);
+}
+
+.award-icon{
+    width: 100px;
+    height: 100px;
+    float: left;
+    margin: 100px 0 0 200px;
+    line-height: 20px;
+}
+
+.award-icon .i-award{
+    margin-bottom: 10px;
+}
+
+/*seventh section////////////////////////////////////////////*/
+.pricing{
+    height: 100vh;
+}
+
+.pricing-container{
+    width: 900px;
+    height: 400px;
+    margin: auto;
+}
+
+.pricing-content{
+    width: 250px;
+    height: 400px;
+    float: left;
+    margin-left: 50px;
+    position: relative;
+}
+
+.pricing-content::after{
+    width: 100%;
+    opacity: 0.3;
+    z-index: 1;
+}
+
+.pricing-content:hover::after{
+    transition: 1s;
+}
+
+.p-content{
+    position: absolute;
+    z-index: 2;
+    width: 250px;
+    height: 400px;
+}
+
+.p{
+    margin-top: 50px;
+    font-size: 17px;
+}
+
+.circle{
+     width: 85px;
+     height: 85px;
+     border-radius: 50%;
+     margin-left: 80px;
+}
+
+.title1{
+    margin-top: 15px;
+}
+.pricing-p{
+    letter-spacing: 1px;
+    line-height: 20px;
+}
+
+button{
+    width: 130px;
+    height: 30px;
+    background-color: #e6e3e3;
+    color: rgb(113, 87, 4);
+}
+
+/*eighth section///////////////////////////////////////////////*/
+.person{
+    background-image: url(../images/WhatsApp\ Image\ 2026-03-16\ at\ 8.03.23\ PM.jpeg);
+}
+
+.person-container{
+    width: 400px;
+    float: left;
+    margin-left: 200px;
+}
+
+.person-content{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+    overflow: hidden;
+    margin: 50px 20px 0 0;
+}
+
+.person-container h2{
+    margin-top: 80px;
+}
+
+.person-container p{
+    margin-top: 30px;
+}
+
+/*ninth section///////////////////////////////////////////////////////*/
+.team-container{
+    width: 1080;
+    height: 400px;
+    margin: auto;
+}
+
+.team-content{
+    width: 300px;
+    height: 300px;
+    float: left;
+    margin:0 30px;
+    position: relative;
+}
+
+.team-img{
+    width: 80%;
+    height: 65%;
+    margin: 10px 30px;
+    position: relative;
+}
+
+.team-icon{
+    position: absolute;
+    z-index: 20;
+    visibility: hidden;
+    width: 30px;
+    height: 100px;
+    top: 0;
+    right: 0;
+}
+
+.team-i{
+    margin-top: 5px;
+}
+
+.team-content:hover .team-icon{
+    visibility: visible;
+}
+
+.team-content::after{
+    z-index: 22;
+    width: 100%;
+    background-color: rgba(41, 38, 36, 0.2);
+}
+
+/*tenth section////////////////////////////////////////////////////////////*/
+.recent-container{
+    width: 900px;
+    height: 420px;
+    margin: auto;
+}
+
+.recent-content{
+    width: 250px;
+    height: 420px;
+    float: left;
+    margin-left: 50px;
+    position: relative;
+}
+
+.recent-content::after{
+    width: 100%;
+    background-color: rgba(57, 57, 56, 0.2);
+    z-index: 1;
+}
+
+.r-content{
+    width: 250px;
+    height: 420px;
+    position: absolute;
+    z-index: 4;
+}
+
+.r-content img{
+    width: 80%;
+    height: 50%;
+}
+
+ .r-content a{
+    color: rgb(113, 87, 4);
+    text-decoration: none;
+}
+
+.recent-icon{
+    width: 90%;
+    height: 30px;
+    margin: 10px 0 0 15px;
+}
+
+.recent-p{
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.recent-paragraph{
+    color: rgb(99, 98, 98);
+}
+
+.recent-content:hover .recent-paragraph, .recent-content:hover .recent-p, .recent-i{
+color: rgb(152, 100, 2);
+}
+
+/*last section//////////////////////////////////////////////////////*/
+.last{
+    margin-top: 100px;
+    height: 300px;
+}
+
+.last img{
+    width: 180px;
+    height: 150px;
+}
+
+.last-icon{
+    width:400px;
+    height: 80px;
+    margin: 15px 0 0 35%;
+}
+
+.last-icon div{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color:rgba(255, 165, 0, 0.7);
+    float: left;
+    margin-left: 10px;
+}
+
+.last-icon div:hover{
+    background-color: rgb(152, 100, 2);
+}
+
+.last-icon i{
+    font-size: 25px;
+}
+
+.last p{
+    color: rgb(149, 148, 148);
+    word-spacing: 1.5px;
+}
