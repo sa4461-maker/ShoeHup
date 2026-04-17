@@ -39,7 +39,7 @@ body{
 position: absolute;
 left: 8px;
 top: 50%;
-transform: translateY(-50%);
+transform: translate(0, -50%);
 }
 
 .list{
